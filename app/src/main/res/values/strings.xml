@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photo Culler</string>
+    <string name="pick_folder">选择照片目录</string>
+    <string name="no_folder">尚未选择目录</string>
+    <string name="summary_empty">当前 0 张</string>
+    <string name="no_photo_selected">尚未选择照片</string>
+    <string name="preview_image">照片预览</string>
+    <string name="preview_placeholder">请选择目录并等待扫描</string>
+    <string name="info_placeholder">打开目录后，这里会显示当前照片信息。</string>
+    <string name="prev_photo">上一张</string>
+    <string name="next_photo">下一张</string>
+    <string name="action_delete">标记删除</string>
+    <string name="action_restore">恢复</string>
+    <string name="action_view_deleted">查看已标记删除</string>
+    <string name="action_commit_delete">删除已标记</string>
+    <string name="action_restore_selected">恢复已选择</string>
+    <string name="action_delete_selected">删除已选择</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_select_all">全选</string>
+    <string name="action_clear_selection">取消全选</string>
+    <string name="deleted_dialog_hint">点击缩略图可多选，然后恢复选中的已标记删除照片。</string>
+</resources>
